@@ -71,7 +71,6 @@ Thumbs.db
 *.ply
 
 # IDE files
-.vscode/settings.json
 .idea/
 *.swp
 *.swo
@@ -133,3 +132,5 @@ output/evaluation/*
 !README.md
 !requirements.txt
 !setup.pyblender/
+config.bat
+node_modules
